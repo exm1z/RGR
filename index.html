@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RGR — Графічний редактор</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <details><summary>Файл</summary><div class="menu"><button id="clear">Очистити</button><button id="save">Зберегти PNG</button></div></details>
+    <details><summary>Об’єкти</summary><div class="menu">
+      <button data-shape="Крапка">Крапка</button>
+      <button data-shape="Лінія">Лінія</button>
+      <button data-shape="Прямокутник">Прямокутник</button>
+      <button data-shape="Еліпс">Еліпс</button>
+      <button data-shape="Лінія з кружечками">Лінія з кружечками</button>
+      <button data-shape="Каркас куба">Каркас куба</button>
+    </div></details>
+    <details><summary>Засоби</summary><div class="menu">
+      <button id="openTool">Відкрити ToolWin</button>
+      <button data-layout="6,1">6 x 1</button>
+      <button data-layout="3,2">3 x 2</button>
+      <button data-layout="2,3">2 x 3</button>
+      <button data-layout="1,6">1 x 6</button>
+      <button id="closeTool">Закрити ToolWin</button>
+    </div></details>
+    <details><summary>Довідка</summary><div class="menu"><button id="about">Про програму</button></div></details>
+  </nav>
+  <p id="status">Обрано: Крапка | Об’єктів: 0/121</p>
+  <canvas id="canvas" width="900" height="520"></canvas>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
